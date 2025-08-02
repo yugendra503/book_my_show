@@ -1,0 +1,30 @@
+.exclusive{
+    background-color: black;
+    color: white;
+}
+figure img {
+    padding :10px;
+}
+.banner1,
+.banner2,
+.banner3,
+.banner4,
+.banner5,
+.banner6,
+.banner7{
+    width: 100%;
+    height: 450px;
+    background-image: url(assests/bg\ black\ img.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:white;
+}
+
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+
+}

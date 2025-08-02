@@ -1,0 +1,27 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0%;
+}
+
+header{
+    width: 100%;
+}
+
+
+button{
+    width: 10%;
+    height: 50px;
+    background-color: green;
+    color: white;
+    margin-bottom: 10px;
+    border: none;
+}
+.custom{
+    width: 50%;
+   color:  red;
+   padding:5px;
+   
+}
+

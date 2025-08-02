@@ -1,0 +1,82 @@
+
+.nav-link{
+    margin: 10px;
+    text-align: center;
+    padding: 5px 15px !important;
+}
+.header{
+    background-color: white;
+    border-bottom: 1px solid grey;
+}
+.logo{
+    width: 100px;
+    padding: o;
+}
+.yogi{
+    width: 280px;
+    padding: 10px;
+    margin: 10px;
+}
+.premier{
+    background-color: black;
+    color: white;
+}
+.exclusive{
+    background-color: black;
+    color: white;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+  }
+.icons{
+    background-color:black;
+    color: white;
+}
+
+.app{
+    background-color:black;
+    color: white;
+
+
+}
+.mainlogo{
+    background-color:black;
+    color: white;
+
+
+}
+
+.mainapp{
+    background-color:black;
+    color: white;
+
+
+
+}
+.item a{
+    color: black;
+    text-decoration: none;
+}
+.item{
+        height: 100%;
+
+}
+.bgs{
+    height: 100%;
+    box-shadow: 1px 1px 10px rgb(66, 65, 65) !important;
+    padding: 10px;
+}
+
+.hai{
+    box-shadow: 1px 1px 10px lightcoral;
+ 
+}
+.custom{
+     width: 50%;
+   color:  red;
+   padding:5px;
+   
+
+}

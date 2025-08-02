@@ -1,0 +1,1785 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="pro.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="dist/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="dist/assets/owl.theme.default.min.css">
+
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.2.2/css/dataTables.dataTables.min.css">
+
+<style>
+    .search {
+        width:50%;
+        border:1px solid #000;
+        height:40px;
+        margin:10px;
+        
+    }
+    .search a {
+        color:#000;
+        text-decoration: none;
+        padding:50px;    
+    }
+</style>
+</head>
+
+<body>
+
+
+    <!--Modal Starts-->
+    <div class="modal fade mb-10" id="search" data-bs-backdrop="static">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title">search</h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+
+                    <div class="row">
+
+
+                        <div class="col-3">
+
+                            <ul>
+                                <h5>Telugu</h5>
+                                <li>Aditya 369 <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                <li>Arya <i class="bi bi-heart-fill text-danger"></i> 85%</li>
+                                </li>
+                                <li>Kantara <i class="bi bi-heart-fill text-danger"></i> 92%</li>
+                                </li>
+                                <li>kgf <i class="bi bi-heart-fill text-danger"></i> 95%</li>
+                                </li>
+                                <li>Hanuman <i class="bi bi-heart-fill text-danger"></i> 93%</li>
+                                </li>
+                                <li>28 Degree Celsius (UA) <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+                                <li>Court: State vs A Nobody (UA13) <i class="bi bi-heart-fill text-danger"></i> 95%
+                                </li>
+                                </li>
+                                <li>Vrushabha (UA16) <i class="bi bi-heart-fill text-danger"></i> 85%</li>
+                                </li>
+                                <li>Veera Dheera Sooran - Part 2 (Telugu) (UA13) <i
+                                        class="bi bi-heart-fill text-danger"></i> 89%</li>
+                                </li>
+                                <li>Sivaagna (UA13) <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <h5>Hindi</h5>
+                            <ul>
+                                <li>sikandar <i class="bi bi-heart-fill text-danger"></i> 62%</li>
+                                </li>
+                                <li>Chhaava(UA16) <i class="bi bi-heart-fill text-danger"></i> 92%</li>
+                                </li>
+                                <li>Hunterr(18+) (UA13) <i class="bi bi-heart-fill text-danger"></i> 71%</li>
+                                </li>
+                                <li>The Diplomat (UA13) <i class="bi bi-heart-fill text-danger"></i> 88%</li>
+                                </li>
+                                <li>Pushpa-2:The Rule (Hindi) (UA16) <i class="bi bi-heart-fill text-danger"></i> 85%
+                                </li>
+                                </li>
+                                <li>Saanam Teri Kasam (UA13) <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+                                <li>A Minecraft Movie (3D) (Hindi) (UA7) <i class="bi bi-heart-fill text-danger"></i>
+                                    90%</li>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul>
+                                <h5>English</h5>
+
+                                <li>A Minecraft Movie <i class="bi bi-heart-fill text-danger"></i> 83%</li>
+                                </li>
+                                <li>Black Bag <i class="bi bi-heart-fill text-danger"></i> 75%</li>
+                                </li>
+                                <li>Snow White(U) <i class="bi bi-heart-fill text-danger"></i> 70%</li>
+                                </li>
+                                <li>The Wild Robot(U) <i class="bi bi-heart-fill text-danger"></i> 94%</li>
+                                </li>
+                                <li>Mona 2(U) <i class="bi bi-heart-fill text-danger"></i> 84%</li>
+                                </li>
+                                <li>One of Them Days (A) <i class="bi bi-heart-fill text-danger"></i> 84%</li>
+                                </li>
+                                <li>Mufasa:The Lion King(U) <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+                                <li>Mickey 17(A) <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+                                <li>Flow(U) <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <ul>
+                                <h5>Tamil</h5>
+
+                                <li>Veera Dheera Sooran - Part 2 <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+
+                                <h5>Malayalam</h5>
+                                <li>L2 Empuraan(UA16) <i class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+
+                                <h5>Korean</h5>
+                                <li>Seventeen Right Here World Tour in Cinimas <i
+                                        class="bi bi-heart-fill text-danger"></i> 90%</li>
+                                </li>
+
+                            </ul>
+                        </div>
+
+
+                    </div>
+
+                </div>
+                <div class="modal-footer">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Modal Ended-->
+
+
+    <section class="container">
+        <div class="row">
+
+            <div class="col-md-4">
+                <h3>Book<img src="assests pro/logo.svg" class="logo" alt="">Show</h3>
+
+            </div>
+
+            <div class="col-md-6 ">
+                <div class="search w-100">
+ <a href="#search" data-bs-toggle="modal">Search Now
+                        <i class="bi bi-search"></i>
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="col-md-2">
+                <div class="row">
+                    <a href="#bank" data-bs-toggle="modal" class="btn btn-info">Banglore
+
+                    </a>
+
+                </div>
+            </div>
+
+
+            <div class="col-md-2">
+
+                <!--offcanvas Starts-->
+                <div class="offcanvas offcanvas-start" id="start">
+                    <div class="offcanvas-header">
+                        <h4 class="offcanvas-title">Welcome to Rayalaseema</h4>
+                    </div>
+                    <div class="offcanvas-body">
+                        <p>hjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjv</p>
+                    </div>
+                </div>
+                <!--offcanvas Ended-->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!--Modal Starts-->
+    <div class="modal fade" id="bank" data-bs-backdrop="static">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">bank</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <h5 class="text-center">Popular Cities</h5>
+
+                        <div class="col-md-2 p-3">
+                            <img src="assests/kolkata.avif" alt="">
+                            <h5>Kolkata</h5>
+                        </div>
+
+                        <div class="col-md-2 p-3">
+                            <img src="assests/banglore.png" alt="">
+                            <h5>Banglore</h5>
+                        </div>
+
+                        <div class="col-md-2 p-3">
+                            <img src="assests/hyderabad.png" alt="">
+                            <h5>Hyderabad</h5>
+                        </div>
+
+
+                        <div class="col-md-2 p-3">
+                            <img src="assests/chennai.avif" alt="">
+                            <h5>Chennai</h5>
+                        </div>
+
+
+                        <div class="col-md-2 p-3">
+                            <img src="assests/chandigrah.avif" alt="">
+                            <h5>chandigarh</h5>
+                        </div>
+
+                        <div class="col-md-2 p-3">
+                            <img src="assests/ahemdabad.avif" alt="">
+                            <h5>Ahemadabad</h5>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+
+                <div class=" m-3 " id="vinay">
+
+
+                    <button class=" text-danger" data-bs-toggle="collapse" data-bs-target="#vinay">View all
+                        Cities</button>
+
+                    <div class="row">
+                        <h5 class="text-center p-5">other Cities</h5>
+
+                        <div class="col-3">
+                            <h6>Aalo</h6>
+                            <h6>Addanki</h6>
+                            <h6>Agar Malwa</h6>
+                            <h6>Ahmedgarh</h6>
+                            <h6>Akbarpur</h6>
+                            <h6>Alakode</h6>
+                            <h6>Alibaug</h6>
+                        </div>
+
+
+
+                        <div class="col-3">
+                            <h6>Abohar</h6>
+                            <h6>Adilabad</h6>
+                            <h6>Agartala</h6>
+                            <h6>Ahore</h6>
+                            <h6>Akividu</h6>
+                            <h6>Alangudi</h6>
+                            <h6>Aligarh</h6>
+                        </div>
+
+
+
+
+                        <div class="col-3">
+                            <h6>Abu Road</h6>
+                            <h6>Adimali</h6>
+                            <h6>Agiripalli</h6>
+                            <h6>Aizawl</h6>
+                            <h6>Akluj</h6>
+                            <h6>Alangulam</h6>
+                            <h6>Alipurduar</h6>
+                        </div>
+
+
+
+                        <div class="col-3">
+                            <h6>Achampet</h6>
+                            <h6>Adipur</h6>
+                            <h6>Agra</h6>
+                            <h6>Ajmer</h6>
+                            <h6>Akola</h6>
+                            <h6>Alappuzha</h6>
+                            <h6>Alibaug</h6>
+                        </div>
+
+
+                    </div>
+
+                    <button class="btn btn-outline-danger " data-bs-toggle="collapse" data-bs-target="#vinay">Hide all
+                        Cities</button>
+
+
+                </div>
+
+
+                <div class="modal-footer">
+                    <button data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Modal Ended-->
+
+
+
+
+
+    <header class="container-fluid ">
+        <nav class="navbar navbar-expand-md">
+            <div class="container">
+                <a href="" class="navbar-brand"></a>
+
+                <button class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav me-auto">
+
+                        <li class="nav-item">
+                            <a href="movies.html" class="nav-link">Movies</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="stream.html" class="nav-link">Stream</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="events.html" class="nav-link">Events</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="plays.html" class="nav-link">Plays</a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a href="sports.html" class="nav-link">Sports</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="activities.html" class="nav-link">Activities</a>
+                        </li>
+                    </ul>
+
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a href="listyourshow.html" class="nav-link">ListYourShow</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="corporates.html" class="nav-link">Corporates</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="offers.html" class="nav-link">Offers</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="gifts.html" class="nav-link">Gift cards</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="#start" data-bs-toggle="offcanvas" class="nav-link">More</a>
+                        </li>
+
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+
+
+
+
+
+
+    <section class="container-fluid">
+
+        <div class="carousel slide" data-bs-ride="carousel" id="mainSlide">
+
+            <div class="carousel-indicators">
+                <button data-bs-target="#mainSlide" data-bs-slide-to="0" class="active"></button>
+                <button data-bs-target="#mainSlide" data-bs-slide-to="1"></button>
+                <button data-bs-target="#mainSlide" data-bs-slide-to="2"></button>
+                <button data-bs-target="#mainSlide" data-bs-slide-to="3"></button>
+
+
+
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="assestsmovies/img1.avif" class="w-100" alt="">
+                </div>
+                <div class="carousel-item">
+                    <img src="assestsmovies/s.avif" class="w-100" alt="">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="assestsmovies/sikandar12.avif" class="w-100" alt="">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="assestsmovies/img2.avif" class="w-100" alt="">
+                </div>
+
+            </div>
+
+            <!--prev & Next Buttons-->
+            <button data-bs-target="#mainSlide" data-bs-slide="prev" class="carousel-control-prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button data-bs-target="#mainSlide" data-bs-slide="next" class="carousel-control-next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="container ">
+        <h3 class="mb-3 text-left">Recommended Movies</h3>
+
+
+        <div class="owl-carousel owl-theme">
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/k1.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Arjun S/O Vyjayannthi</h5>
+                    <a href="#">
+                        <h6>Action/ Drama/ Thriller</h6>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/m1.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Empuraan</h5>
+                    <a href="#">
+                        <h6>Action / Thriller</h6>
+                    </a>
+                </div>
+             
+
+
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/court.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Court</h5>
+                    <a href="#">
+                        <h6 class=" ">Action / Thriller</h6>
+                    </a>
+    
+                </div>
+            </div>
+
+
+            <div class="item p-2">
+                <div class="bgs">
+
+
+                    <img src="assestsmovies/mad2.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Mad Square</h5>
+                    <h6>Comedy / Drama</h6>
+                </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+
+                <div class="bgs">
+                    <img src="assestsmovies/sikandar.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Sikandar</h5>
+                    <h6>Action/Drama</h6>
+    
+                </div>
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/goog.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Good Bad Ugly
+    
+                    </h5>
+                    <h6>Action/ Drama/ Thriller</h6>
+                </div>
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/jaat.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Jaat</h5>
+                    <h6>Action / Drama</h6>
+                </div>
+            </div>
+
+            <div class="item p-2">
+                <div class=" bgs">
+                    <img src="assestsmovies/sinners.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Sinners</h5>
+                    <h6>Horror / Thriller</h6>
+                </div>
+            </div>
+
+
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/odela2.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Odela 2</h5>
+                    <h6>Supernatural / Thriller </h6>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+    <section class="container ">
+        <img src="assestsmovies/banner.avif" class="w-100" alt="">
+    </section>
+
+
+    <section class="container p-3 ">
+        <h3 class="mb-3 text-left">The Best of Live Events</h3>
+
+
+        <div class="owl-carousel owl-theme">
+
+            <div class="item p-2">
+                <img src="assestsmovies/c12.avif" class="rounded-3" alt="">
+
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/ab1.avif" class="rounded-3" alt="">
+
+
+
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/tshow.avif" class="rounded-3" alt="">
+
+
+            </div>
+
+
+            <div class="item p-2">
+                <img src="assestsmovies/ad1.avif" class="rounded-3" alt="">
+
+
+            </div>
+
+
+
+            <div class="item p-2">
+                <img src="assestsmovies/kd1.avif" class="rounded-3" alt="">
+
+
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/music-shows.avif" class="rounded-3" alt="">
+
+
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/le1.avif" class="rounded-3" alt="">
+
+
+
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/le2.avif" class="rounded-3" alt="">
+
+
+            </div>
+
+
+
+            <div class="item p-2">
+                <img src="assestsmovies/le3.avif" class="rounded-3" alt="">
+
+
+            </div>
+
+
+            <div class="item p-2">
+                <img src="assestsmovies/le4.avif" class="rounded-3" alt="">
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+    <section class="container  premier ">
+        <img src="assestsmovies/premi.avif" class="w-100 rounded-3" alt="">
+
+
+        <h3 class="p-3">premieres</h3>
+        <p class="p-1">Brand new release every Friday</p>
+
+        <div class="owl-carousel owl-theme">
+
+            <div class="item p-2">
+                <img src="assestsmovies/hd1.avif" class="rounded-3" alt="">
+
+                <h6 class="p-3">Hide N Seek</h6>
+
+
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/four.avif" class="rounded-3" alt="">
+                <h6 class="p-3">Four On Ele</h6>
+
+
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/companion.avif" class="rounded-3" alt="">
+
+                <h6 class="p-3">Companion</h6>
+
+
+            </div>
+
+
+            <div class="item p-2">
+
+                <img src="assestsmovies/pri sons.avif" class="rounded-3" alt="">
+
+                <h6 class="p-3">(Pri) Sons</h6>
+
+
+
+
+            </div>
+
+
+
+            <div class="item p-2">
+
+                <img src="assestsmovies/the room next door.avif" class="rounded-3" alt="">
+
+                <h6 class="p-3">The Room Next Door</h6>
+
+
+
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/batman ninja vs.yakuza leaguage.avif" class="rounded-3" alt="">
+
+                <h6 class="p-3">Batman Ninja Vs . Yakuza Leaguage</h6>
+
+
+
+
+
+            </div>
+
+            <div class="item p-2">
+
+
+                <img src="assestsmovies/com preview.avif" class="rounded-3" alt="">
+
+                <h6 class="p-3">Companion (Preview)</h6>
+            </div>
+
+            <div class="item p-2">
+                <img src="assestsmovies/veda.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Veda</h5>
+            </div>
+
+
+        </div>
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+    <section class="container ">
+        <h3 class="mb-3 text-left">Your Music Studio</h3>
+
+
+        <div class="owl-carousel owl-theme drama">
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/alan walker india tour-hyderabad.avif" alt="">
+
+                    <h5 class="pt-3">ALAN WALKER </h5>
+                    <h6>INDIA TOUR-HYDERABAD</h6>
+    
+    
+                </div>
+
+
+            </div>
+
+            <div class="item p-2">
+
+              <div class="bgs">
+                <img src="assestsmovies/shruthi haasan live at odeum by prism.avif" alt="">
+
+                <h5 class="pt-3">Shruthi Haasan</h5>
+                <h6>ODEUM AT PRISM</h6>
+              </div>
+
+
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/guns.avif" alt="">
+
+                    <h5 class="pt-3">Guns N' Roses:India 2025</h5>
+                </div>
+              
+            </div>
+
+
+
+
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/ks.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">K.S.Chitra's Chithramurutham 2.0</h5>
+    
+                </div>
+            </div>
+
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/ks1.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">Swiftchella -A Taylor 
+    
+                    </h5>
+    
+                    <h6>Hyderabad Club Gigs</h6>
+      
+                </div>
+
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/ks2.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3"> Rekha Bhardwaj</h5>
+                    <h6>Hyderabad Concerts</h6>
+                </div>
+              
+
+
+
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/ks3.avif" class="rounded-3" alt="">
+                    <h5 class="pt-3">INITiATION DAY</h5>
+                    <h6>Revanth At Hyderabad </h6>
+                </div>
+            </div>
+
+
+        </div>
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+    <section class="container ">
+        <h3>Outdoor Events</h3>
+
+        <div class="owl-carousel owl-theme ">
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/jalavihar water park.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Jalavihar Water Park</h5>
+               </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+              <div class="bgs">
+                  
+                <img src="assestsmovies/ramoji.avif" class="rounded-3" alt="">
+                <h5 class="p-3">
+                    Ramoji Film City Hyderabad
+                </h5>
+              </div>
+            </div>
+
+
+
+            <div class="item p-2">
+                <div class="bgs">
+                    
+                <img src="assestsmovies/wonderla.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">
+                    Wonderala  Park Hyderabad
+                </h5>
+                </div>
+            </div>
+
+            <div class="item p-2">
+          <div class="bgs">
+                  
+            <img src="assestsmovies/raj.avif" class="rounded-3" alt="">
+            <h5 class="p-3">RajKumari By Nayab Midha</h5>
+          </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+
+               <div class="bgs">
+                <img src="assestsmovies/theer.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Thrill City Hyderabad</h5>
+               </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+              <div class="bgs">
+                <img src="assestsmovies/stand up com open.avif" class="rounded-3" alt="">
+                <h5 class="p-3"> Telugu Stand Up Comedy</h5>
+              </div>
+            </div>
+
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="container ">
+        <h3>Laughter therapy</h3>
+
+        <div class="owl-carousel owl-theme drama">
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/Ancool by anu menon.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Ancool By Anu Menon</h5>
+
+               </div>
+            </div>
+
+
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/telugu clean comedy night.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Telugu Clean Comedy Night</h5>
+
+                </div>
+            </div>
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/spoiler.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Spoiler Alert  Solo by Anushu Mor</h5>
+
+               </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/karunesh talwar live 2025.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Karunesh Talwar Live 2025</h5>
+
+               </div>
+
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/sex jokes.avif" class="rounded-3" alt="">
+                    <h5 class="p-3">Sex jokes At Hyderabad</h5>
+                </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/frd.avif" class="rounded-3" alt="">
+                    <h5 class="p-3">Friday Night Laughs</h5>
+                </div>
+               
+            </div>
+
+
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/fre.avif" class="rounded-3" alt="">
+                    <h5 class="p-3">Freshers Party Ft.Kullu</h5>
+                </div>
+              
+            </div>
+
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/late night comdey.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Late Night Stand Up Comedy Show</h5>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="container">
+        <h2>Popular Events</h2>
+
+        <div class="owl-carousel owl-theme drama">
+
+            <div class="item p-2">
+
+                <div class="bgs">
+                    
+                <img src="assestsmovies/stand up comedy.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Standard Up Comedy</h5>
+                </div>
+            </div>
+
+
+
+            <div class="item p-2">
+              <div class="bgs">
+                <img src="assestsmovies/pottery.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Pottery Workshop HeartCup Coffee</h5>
+              </div>
+
+            </div>
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/resin art.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Resin Art Workshop At  </h5>
+               </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/speed.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Small World Speed Dating </h5>
+
+               </div>
+
+            </div>
+
+            <div class="item p-2">
+            <div class="bgs">
+                <img src="assestsmovies/band.avif" class="rounded-3" alt="">
+                <h5 class="p-3">BAND CAPRICIO LIVE CONCERT</h5>
+
+            </div>
+            </div>
+
+
+
+            <div class="item p-2">
+           <div class="bgs">
+            <img src="assestsmovies/coffe.avif" class="rounded-3" alt="">
+            <h5 class="p-3">Coffe with Kathalu in Hyderabad </h5>
+
+           </div>
+            </div>
+
+
+
+            <div class="item p-2">
+              <div class="bgs">
+                <img src="assestsmovies/shruthi haasan live at odeum by prism.avif" class="rounded-3" alt="">
+                <h5 class="p-3">shruthi haasan live at odeum by prism</h5>
+
+              </div>
+            </div>
+
+
+            <div class="item p-2">
+              <div class="bgs">
+                <img src="assestsmovies/late night comdey.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Late Night Comedy Comedy</h5>
+
+              </div>
+            </div>
+
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="container ">
+        <h2>The Latest Plays</h2>
+
+        <div class="owl-carousel owl-theme drama">
+
+            <div class="item p-2">
+              <div class="bgs">
+                <img src="assestsmovies/lp 1.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Ishq Sufiyana By Laksh Maheswari</h5>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+              <div class="bgs">
+                <img src="assestsmovies/lp2.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Open Mic (Storytelling )</h5>
+              </div>
+            </div>
+
+            <div class="item p-2">
+                <div class="bgs">
+                    <img src="assestsmovies/lp3.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Anaganaga Movie At Hyderabad</h5>
+                </div>
+
+            </div>
+
+
+
+            <div class="item p-2">
+            <div class="bgs">
+                <img src="assestsmovies/lp4.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Cymax VR Events in Hyderabad</h5>
+
+            </div>
+            </div>
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/sutra.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Sutradhar Presents Maha Periyava</h5>
+
+               </div>
+            </div>
+
+
+
+            <div class="item p-2">
+              <div class="bgs">
+                <img src="assestsmovies/hai.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Qubool Hai Movie At Mumbai </h5>
+
+              </div>
+            </div>
+
+
+
+
+            <div class="item p-2">
+
+              <div class="bgs">
+                <img src="assestsmovies/bou.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Bougainvillea Experience Stories</h5>
+
+              </div>
+            </div>
+
+
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/team.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Team Natyaved Presents Hasikaran</h5>
+
+               </div>
+            </div>
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="container ">
+        <h4>Top Games And Sports Events</h4>
+
+        <div class="owl-carousel owl-theme drama">
+
+            <div class="item p-2">
+              <div class="bgs">
+                <img src="assestsmovies/fit.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Fit Walk/Run-2025 Presenting At Hyderabad</h5>
+            
+              </div>
+            </div>
+
+
+
+            <div class="item p-2">
+
+               <div class="bgs">
+                <img src="assestsmovies/vande mataram.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Vande Mataram Virtual Marathon in Mumbai</h5>
+           
+               </div>
+            </div>
+
+            <div class="item p-2">
+               <div class="bgs">
+                 
+                <img src="assestsmovies/run ocean.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Run for the Ocean-Get Medal by Courier</h5>
+
+               </div>
+            </div>
+
+
+
+            <div class="item p-2">
+              <div class="bgs">
+                  
+                <img src="assestsmovies/international day.avif" class="rounded-3" alt="">
+                <h5 class="p-3">International Day Of Sport -Walkathon</h5>
+
+              </div>
+            </div>
+
+            <div class="item p-2">
+
+              <div class="bgs">
+                <img src="assestsmovies/tg4.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Chess Tournament By The Chess Circle -Online</h5>
+
+              </div>
+            </div>
+
+
+
+            <div class="item p-2">
+
+              <div class="bgs">
+                <img src="assestsmovies/tg3.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Rajasthan Royals Vs Chennai Super Kings</h5>
+              </div>
+
+            </div>
+
+
+
+
+            <div class="item p-2">
+               <div class="bgs">
+                <img src="assestsmovies/tg2.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Global Online Chess Championship</h5>
+
+               </div>
+            </div>
+
+
+
+            <div class="item p-2">
+
+              <div class="bgs">
+                <img src="assestsmovies/tg1.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Lucknow Super Gaints Vs Punjab Kings</h5>
+
+              </div>
+            </div>
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="container">
+        <h3>Explore Fun Activities</h3>
+
+        <div class="owl-carousel owl-theme ">
+
+            <div class="item p-2 ">
+
+                <div class="bgs">
+                    <img src="assestsmovies/snow world.avif" class="rounded-3" alt="">
+                    <h5 class="p-3">Snow World Hyderabad</h5>
+    
+              
+                </div>
+                 </div>
+
+
+
+            <div class="item p-2 ">
+
+               <div class="bgs">
+                <img src="assestsmovies/hidden.avif" class="rounded-3" alt="">
+                <h5 class="p-3">The Hidden Castle Resort Hyderabad</h5>
+           
+               </div>
+            </div>
+
+            <div class="item p-2">
+
+               <div class="bgs">
+                <img src="assestsmovies/ocean par.avif" class="rounded-3" alt="">
+                <h5 class="p-3">Ocean Park Hyderabad</h5>
+           
+               </div>
+            </div>
+
+
+
+            <div class="item p-2 ">
+
+               <div class="bgs">
+                <img src="assestsmovies/experium.avif" class="rounded-3" alt="">
+                <h5 class="p-3">EXPERIUM Visit At Banglore</h5>
+            
+               </div>
+            </div>
+
+            <div class="item p-2 ">
+
+               <div class="bgs">
+                <img src="assestsmovies/efe 4.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Wid Water Theme park</h5>
+
+               </div>
+            </div>
+
+
+
+            <div class="item p-2 ">
+
+               <div class="bgs">
+                <img src="assestsmovies/efe5.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">DAY OUTING @ PRAGATI RESORTS</h5>
+           
+               </div>
+            </div>
+
+
+
+
+            <div class="item p-2 ">
+               <div class="bgs">
+                <img src="assestsmovies/efe 2.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Salar Jung Museum Visit </h5>
+
+               </div>
+            </div>
+
+
+
+            <div class="item p-2 ">
+
+               <div class="bgs">
+                <img src="assestsmovies/efe 1.avif" class="rounded-3" alt="">
+
+                <h5 class="p-3">Thrill City India At Banglore</h5>
+                
+               </div>
+            </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/2.2.2/js/dataTables.min.js"></script>
+
+    <script src="dist/owl.carousel.min.js"></script>
+    <script src="counterup.js"></script>
+
+
+
+
+
+
+    <script>
+        $('#myTable').DataTable();
+        $(".events").counterUp()
+        $('.owl-carousel').owlCarousel({
+            loop: true,
+            margin: 20,
+            nav: true,
+            center: true,
+            autoplay: true,
+            autoplayTimeout: 1000,
+            autoplayHoverPause: true,
+            responsive: {
+                0: {
+                    items: 2
+                },
+                600: {
+                    items: 4
+                },
+                1000: {
+                    items: 5
+                }
+            }
+        })
+    </script>
+
+
+
+
+
+
+
+    <section class="container">
+        <h3>Trending Searches Right Now</h3>
+
+        <div class="row">
+            <div class="col-md-2 ">
+                <button class="btn btn-outline-danger">Kgf 2</button>
+                <h6 class="p-2">Movies</h6>
+
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-outline-danger">War 2</button>
+                <h6 class="p-2">Movies</h6>
+
+            </div>
+
+            <div class="col-md-2 ">
+                <button class="btn btn-outline-danger">Devara</button>
+                <h6 class="p-2">Movies</h6>
+
+            </div>
+
+
+            <div class="col-md-2 ">
+                <button class="btn btn-outline-danger">Hanuman</button>
+                <h6 class="p-2">Movies</h6>
+
+            </div>
+
+            <div class="col-md-2 ">
+                <button class="btn btn-outline-danger">Chhaava</button>
+                <h6 class="p-2">Movies</h6>
+
+            </div>
+
+            <div class="col-md-2 ">
+                <button class="btn btn-outline-danger">OG</button>
+                <h6 class="p-2">Movies</h6>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+    <section class=" container-fluid p-5 icons">
+
+        <div class="p-3">MOVIES NOW SHOWING IN HYDERABAD</div>
+
+        <div class="">
+            <a href="#">Mad Square</a> |
+            <a href="#">Sikandar</a> |
+            <a href="#">Court: State vs ANobody</a> |
+            <a href="#">Robinhood</a> |
+            <a href="#">L2 Empuraan</a>|
+            <a href="#">Arya</a>|
+            <a href="#">Aditya 369</a>
+
+
+        </div>
+
+        <div class="p-3">
+            UPCOMING MOVIES IN HYDERABAD
+            <div>
+                <a href="#">Jack</a>|
+                <a href="#">Jaat</a>|
+                <a href="#">Good Bad Ugly</a>|
+                <a href="#">Meroon</a>|
+                <a href="#">Maranamass</a>|
+                <a href="#">L2 Empuraan</a>|
+
+            </div>
+        </div>
+
+        <div class="p-3">Movies By Genre</div>
+
+        <div>
+            <a href="#">Action Movies</a>|
+            <a href="#">Drama Movies</a>|
+            <a href="#">thriller Movies</a>|
+            <a href="#">adventure Movies</a>|
+            <a href="#">Comedy Movies</a>|
+            <a href="#">Animation Movies</a>|
+            <a href="#">Fantasy Movies</a>|
+            <a href="#">Family Movies</a>|
+            <a href="#">Romantic Movies</a>|
+            <a href="#">Sports Movies</a>|
+
+
+        </div>
+
+        <div class="p-3">
+            MOVIES BY LANGUAGE
+            <div>
+                <a href="#"> Movies in Telugu</a>|
+                <a href="#">Movies in Hindi </a>|
+                <a href="#"> Movies in English</a>|
+                <a href="#">Movies in Tamil </a>|
+                <a href="#">Movies in English 7D</a>|
+                <a href="#">Movies in Tulu</a>|
+                <a href="#">Movies in Rajasthani</a>|
+
+            </div>
+
+        </div>
+
+
+        <div class="p-3">
+            SPORTS EVENTS IN HYDERABAD
+            <div>
+                <a href="#">Running</a>|
+                <a href="#">Chess</a>|
+                <a href="#">Cricket</a>|
+                <a href="#">Cycling</a>|
+                <a href="#">Badmiton</a>|
+                <a href="#">Boxing</a>|
+                <a href="#">Card Games</a>|
+                <a href="#">Athletics</a>|
+
+
+
+            </div>
+        </div>
+
+        <div class="p-3">
+            EVENTS IN TOP CITIES
+            <div>
+                <a href="#">Events in Mumbai</a>|
+                <a href="#">Events in Banglore</a>|
+                <a href="#">Events in Chennai</a>|
+                <a href="#">Events in Hyderabad</a>|
+                <a href="#">Events in Pune </a>|
+                <a href="#">Kolkata</a>|
+            </div>
+        </div>
+
+
+        <div class="p-3"> CINEMAS IN TOP CITIES
+            <div>
+                <a href="#">Cinemas in Kochi</a>|
+                <a href="#">Cinemas in Mumbai</a>|
+                <a href="#">Cinemas in Hyderabad</a>|
+                <a href="#">Cinemas in Banglore</a>|
+                <a href="#">Cinemas in Kolkata</a>|
+                <a href="#">Cinemas in Pune</a>|
+            </div>
+        </div>
+
+
+        <div class="p-3">
+            PLAYS IN TOP CITIES
+            <div>
+                <a href="#">Plays in Mumbai</a>|
+                <a href="#">Plays in Delhi-NCR</a>|
+                <a href="#">Plays in Chennai</a>|
+                <a href="#">Plays in Banglore</a>|
+                <a href="#">Plays in Hyderabad</a>|
+                <a href="#">Plays in Ahmedabad</a>|
+
+            </div>
+        </div>
+
+        <div class="p-3">
+            ACTIVITIES IN TOP CITIES
+
+            <div>
+                <a href="#">Activities in Mumbai </a>|
+                <a href="#">Activities in Delhi-NCR</a>|
+                <a href="#">Activities in Kolkata</a>|
+                <a href="#">Activities in Ahmedabad</a>|
+                <a href="#">Activities in Banglore</a>|
+
+
+            </div>
+        </div>
+
+
+        <div class="p-3">
+            MOVIES NOW Showing
+            <div>
+                <a href="#">Sikandar</a>|
+                <a href="#">Mad Square</a>|
+                <a href="#">Chhaava</a>|
+                <a href="#">L2 Empuraan</a>|
+                <a href="#">Good Bad Ugly</a>|
+                <a href="#">Wild Roller Coaster</a>|
+
+            </div>
+        </div>
+
+
+        <div class="p-3">
+            COUNTRIES
+            <div>
+                <a href="#">Indonesia</a>|
+                <a href="#">Singapore</a>|
+                <a href="#">UAE</a>|
+                <a href="#">Sri Lanka</a>|
+                <a href="#">West Indies</a>|
+
+
+            </div>
+        </div>
+
+
+        <div class="p-3">
+            HELP
+            <div>
+                <a href="#">About Us</a>|
+                <a href="#">Contact Us</a>|
+                <a href="#">Current Opening</a>|
+                <a href="#">Press Release</a>|
+                <a href="#">Press Coverage</a>|
+                <a href="#">FAQS</a>|
+                <a href="#">Terms & Conditions</a>|
+                <a href="#">Privacy Policy</a>|
+
+
+
+
+            </div>
+        </div>
+
+
+
+
+        <div class="p-3">
+            BOOKMYSHOW EXCLUSIVES
+            <div>
+                <a href="#">Lollapalooza India</a>|
+                <a href="#">BookAChange</a>|
+                <a href="#">Corporate Vouchers</a>|
+                <a href="#">Gift Cards</a>|
+                <a href="#">List My Show </a>|
+                <a href="#">Offers</a>|
+                <a href="#">Stream</a>|
+                <a href="#">Trailers</a>|
+
+
+
+            </div>
+        </div>
+
+
+
+    </section>
+
+
+
+    <section class="container-fluid mainlogo m-0 ">
+        <div>
+            ____________________________________________________________________________________________________________<img
+                src="assests pro/logo.svg"
+                alt="">______________________________________________________________________________________________________________
+
+        </div>
+    </section>
+
+
+
+    <section class="container-fluid p-1 app ">
+        <div class="text-center">
+            <a href="#" class="p-2"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="p-2"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="p-2"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="p-2"><i class="bi bi-linkedin"></i></a>
+        </div>
+    </section>
+    <section class="container-fluid mainapp">
+        <div class="text-center p-5">
+            Copyright 2025 © Bigtree Entertainment Pvt. Ltd. All Rights Reserved.
+            <br>
+            The content and images used on this site are copyright protected and copyrights vests with the respective
+            owners. The usage of the content and images on this website is intended to promote the works and no
+            endorsement of the artist shall be implied. Unauthorized use is prohibited and punishable by law.
+        </div>
+    </section>
+
+</body>
+
+</html>
